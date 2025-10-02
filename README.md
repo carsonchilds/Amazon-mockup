@@ -1,19 +1,21 @@
 # Amazon Station Management Dashboard
 
-A modern, responsive web dashboard for Amazon station managers to monitor real-time station operations, staff allocation, and printer health across fulfillment centers.
+A modern, responsive web dashboard for Amazon station managers to monitor real-time station operations, PSA utilization, and printer downtime across fulfillment centers.
 
 ## 🚀 Features
 
 ### Core Functionality
-- **Filtered Station View** - Filter stations by status, staffing, and printer health
+
+- **Filtered Station View** - Filter stations by status, PSA utilization, and printer downtime
 - **Real-Time Alerts** - Live notifications for critical issues and warnings
 - **AI-Supported Recommendations** - Intelligent suggestions with confidence scores
 - **Mobile-Friendly Interface** - Fully responsive design for all devices
-- **Printer Health Insights** - Visual health indicators and detailed metrics
+- **Printer Downtime Insights** - Visual downtime indicators and detailed metrics
 - **End-of-Day Summary Panel** - Key performance metrics and statistics
 - **Quick Action Buttons** - One-click refresh, export, and station management
 
 ### Dashboard Sections
+
 1. **Header** - Amazon branding with notification system
 2. **Navigation Sidebar** - Quick access to different dashboard views
 3. **Statistics Overview** - Real-time KPIs and station health metrics
@@ -25,10 +27,11 @@ A modern, responsive web dashboard for Amazon station managers to monitor real-t
 ## 📊 Mock Data
 
 The dashboard includes realistic mock data for **27 stations** with:
+
 - Station names (Alpha-1 through Control-27)
-- Operational status (Active, Warning, Critical, Inactive)
-- Staffing information (Staffed/Unstaffed)
-- Printer health percentages (0-100%)
+- Operational status (Healthy, Warning, Critical, Inactive)
+- PSA utilization information (Utilized/Available)
+- Printer downtime percentages (0-100%)
 - Package processing counts
 - Last update timestamps
 
@@ -56,12 +59,14 @@ The dashboard includes realistic mock data for **27 stations** with:
 3. **Start presenting** - All features are functional with mock data
 
 ### Live Server (Recommended)
+
 ```bash
 # If you have Live Server extension in VS Code
 Right-click index.html → "Open with Live Server"
 ```
 
 ### Alternative Methods
+
 ```bash
 # Python simple server
 python -m http.server 8000
@@ -75,6 +80,7 @@ npx http-server
 ## 📱 Responsive Design
 
 The dashboard automatically adapts to:
+
 - **Desktop** (1024px+) - Full sidebar and grid layout
 - **Tablet** (768px-1024px) - Stacked panels for better readability
 - **Mobile** (< 768px) - Collapsible sidebar and single-column layout
@@ -82,6 +88,7 @@ The dashboard automatically adapts to:
 ## 🎯 Use Cases
 
 Perfect for:
+
 - **Client presentations** - Professional mockup for Amazon consultancy
 - **Stakeholder demos** - Interactive dashboard prototype
 - **Design reviews** - Modern UI/UX demonstration
@@ -90,6 +97,7 @@ Perfect for:
 ## 🔄 Real-Time Simulation
 
 The dashboard includes simulated real-time updates:
+
 - **Station data refresh** - Package counts and health metrics update
 - **Status changes** - Stations automatically transition between states
 - **Alert system** - New alerts appear based on station conditions
@@ -98,6 +106,7 @@ The dashboard includes simulated real-time updates:
 ## 🎨 Customization
 
 Easy to modify:
+
 - **Colors** - Update CSS custom properties for brand colors
 - **Station data** - Modify `stationsData` array in script.js
 - **Layout** - Adjust CSS grid and flexbox properties
@@ -109,7 +118,7 @@ Easy to modify:
 - ✅ Real-Time Alerts
 - ✅ AI-Supported Recommendations (Human-in-the-Loop)
 - ✅ Mobile-Friendly Interface
-- ✅ Printer Health Insights
+- ✅ Printer Downtime Insights
 - ✅ End-of-Day Summary Panel
 - ✅ Quick Action Buttons
 - ✅ 27 Station Mock Data
@@ -121,6 +130,7 @@ Easy to modify:
 ## 🎯 Presentation Ready
 
 This dashboard is specifically designed for consulting presentations to Amazon, featuring:
+
 - Professional Amazon-branded styling
 - Realistic operational data
 - Interactive functionality
