@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Station Management Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amazon+Ember:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <i class="fab fa-amazon"></i>
+                <span>Station Management</span>
+            </div>
+            <div class="header-actions">
+                <div class="notification-bell">
+                    <i class="fas fa-bell"></i>
+                    <span class="notification-count">3</span>
+                </div>
+                <div class="user-profile">
+                    <span>Manager Portal</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-warehouse"></i>
+                    <span>Stations</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-print"></i>
+                    <span>Printers</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-users"></i>
+                    <span>Staff</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Analytics</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Dashboard Content -->
+        <div class="dashboard-content">
+            <!-- Top Stats -->
+            <section class="stats-section">
+                <div class="stat-card">
+                    <div class="stat-icon green">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number">24</span>
+                        <span class="stat-label">Active Stations</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon orange">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">Issues</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon blue">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number">87%</span>
+                        <span class="stat-label">Staffed</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon purple">
+                        <i class="fas fa-print"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-number">92%</span>
+                        <span class="stat-label">Printer Health</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Filters and Actions -->
+            <section class="controls-section">
+                <div class="filters">
+                    <select id="stationFilter" class="filter-select">
+                        <option value="all">All Stations</option>
+                        <option value="active">Active Only</option>
+                        <option value="issues">With Issues</option>
+                        <option value="inactive">Inactive</option>
+                    </select>
+                    <select id="staffFilter" class="filter-select">
+                        <option value="all">All Staff Status</option>
+                        <option value="staffed">Staffed</option>
+                        <option value="unstaffed">Unstaffed</option>
+                    </select>
+                    <select id="printerFilter" class="filter-select">
+                        <option value="all">All Printer Status</option>
+                        <option value="healthy">Healthy</option>
+                        <option value="warning">Warning</option>
+                        <option value="critical">Critical</option>
+                    </select>
+                </div>
+                <div class="quick-actions">
+                    <button class="action-btn primary">
+                        <i class="fas fa-sync"></i>
+                        Refresh
+                    </button>
+                    <button class="action-btn secondary">
+                        <i class="fas fa-download"></i>
+                        Export
+                    </button>
+                </div>
+            </section>
+
+            <!-- Main Grid -->
+            <div class="dashboard-grid">
+                <!-- Stations Grid -->
+                <section class="stations-grid-section">
+                    <h2>Station Overview</h2>
+                    <div class="stations-grid" id="stationsGrid">
+                        <!-- Stations will be populated by JavaScript -->
+                    </div>
+                </section>
+
+                <!-- Right Panel -->
+                <aside class="right-panel">
+                    <!-- Real-time Alerts -->
+                    <div class="panel-section">
+                        <h3>
+                            <i class="fas fa-bell"></i>
+                            Real-Time Alerts
+                        </h3>
+                        <div class="alerts-list" id="alertsList">
+                            <!-- Alerts will be populated by JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- AI Recommendations -->
+                    <div class="panel-section">
+                        <h3>
+                            <i class="fas fa-robot"></i>
+                            AI Recommendations
+                        </h3>
+                        <div class="recommendations-list" id="recommendationsList">
+                            <!-- Recommendations will be populated by JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- End of Day Summary -->
+                    <div class="panel-section">
+                        <h3>
+                            <i class="fas fa-chart-bar"></i>
+                            Daily Summary
+                        </h3>
+                        <div class="summary-stats">
+                            <div class="summary-item">
+                                <span class="summary-label">Packages Processed</span>
+                                <span class="summary-value">12,847</span>
+                            </div>
+                            <div class="summary-item">
+                                <span class="summary-label">Avg Processing Time</span>
+                                <span class="summary-value">3.2 min</span>
+                            </div>
+                            <div class="summary-item">
+                                <span class="summary-label">Efficiency Rate</span>
+                                <span class="summary-value">94.5%</span>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- Station Detail Modal -->
+    <div id="stationModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalStationName">Station Details</h3>
+                <span class="close" id="closeModal">&times;</span>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Modal content will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
